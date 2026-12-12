@@ -76,7 +76,23 @@ export default function App() {
   }, []);
 
   const handleLoaderDone = useCallback(() => {
+    try {
+      if (localStorage.getItem('writo_cookie_consent')) return;
+    } catch {
+      // Ignore storage access errors in private browsing
+    }
     setTimeout(() => setCookieOpen(true), 450);
+  }, []);
+
+  const handleCloseCookie = useCallback((decision) => {
+    if (decision) {
+      try {
+        localStorage.setItem('writo_cookie_consent', decision);
+      } catch {
+        // Ignore storage access errors in private browsing
+      }
+    }
+    setCookieOpen(false);
   }, []);
 
   // Apply accessibility classes to <html>
@@ -503,7 +519,7 @@ export default function App() {
 
       <CookieBanner
         visible={cookieOpen}
-        onClose={() => setCookieOpen(false)}
+        onClose={handleCloseCookie}
         onOpenLegal={(k) => setLegalKind(k)}
       />
 
