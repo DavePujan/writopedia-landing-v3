@@ -1,0 +1,236 @@
+{
+  "skills": {
+    "animate": {
+      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "computedHash": "eee6b9f1c418da79897249e2d4b6dbd09f680a622605c646be66bc6a8a22e14a",
+      "skillPath": "skills/animate/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "animated-infographic": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "c89149cbaf482128ddfb729d2edf2cef4515d135c53d63501717401ddec320db",
+      "skillPath": "skills/animated-infographic/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
+    "animation-performance": {
+      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "computedHash": "a5ceb2080871f4cb04045a2cef98dc88c5260cb6655f80c9893be5649257e676",
+      "skillPath": "skills/animation-performance/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "animation-principles": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "1c80d12f669e3b114ab751663208dea0360178d470015283337bc4f2e2809046",
+      "skillPath": "skills/animation-principles/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
+    "baseline-ui": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "a7336b9eab7479fb012abc59030fcd9736a31fc6c7cffc0dd9f90b36e34861aa",
+      "skillPath": "skills/baseline-ui/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "chart-animation": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "37b4467c67df65371650380f9e77adc53fc31150b219e81d2f7c405bbf0c3520",
+      "skillPath": "skills/chart-animation/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
+    "choreograph": {
+      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "computedHash": "50d457e4709b74c70df4beef0ead0036875eac09faa68f68d4527569e7690a7c",
+      "skillPath": "skills/choreograph/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "component-canvas": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "9421fe57a5026408838ef15c9dd16d73ccd6fdfed90de345faa26d17499f5771",
+      "skillPath": "skills/component-canvas/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "create-canvas": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "b0d276b1711150ec106060d2f5d88c053246e24057a0d575193079976eb97348",
+      "skillPath": "skills/create-canvas/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "create-design-md": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "2fd65eb377fb0081ae1eb9217856f1dbe5de0f0b5607c6df8f3349708a664ecb",
+      "skillPath": "skills/create-design-md/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "device-frames": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "fb373ad850c221c406bd44eb1126a2cacabc8a48741f18264e7f9f8d73be1499",
+      "skillPath": "skills/device-frames/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "explainer-video": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "ba5796ffa26f6a767553d8f790aa78648ff956d481159cd7f3c838733f673b27",
+      "skillPath": "skills/explainer-video/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
+    "extract-taste": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "112fe9b99c1552109820c6d614cf35a8c32c03f40bf0d57beb26a438bf0322b7",
+      "skillPath": "skills/extract-taste/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "filming-software": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "07d66b9211a3b554101fd9279a5a37d0bac5b2b4494fd460847d3d8d3249f212",
+      "skillPath": "skills/filming-software/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "fix-layout-shift": {
+      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "computedHash": "821d803a78c04c3da7faf59e7292a2bd4200de3986b1b6e95b9b8c4ee0158b1e",
+      "skillPath": "skills/fix-layout-shift/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "fixing-accessibility": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "50fe52aae0661c5aef2d1ed868bbfcda877ce96a6ec16ffa1c8a77dc83ea9695",
+      "skillPath": "skills/fixing-accessibility/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "fixing-metadata": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "b71eee5b670eb1b55ff5f62d65a3e6eed642faf1ade02fb79c2d6c03b36938e2",
+      "skillPath": "skills/fixing-metadata/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "fixing-motion-performance": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "f9d9c68f117fdf33701fc8b103bfefda48903aa68bef70e157ae8f455c954daa",
+      "skillPath": "skills/fixing-motion-performance/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "improve-ui": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "7f913010ca7e6b5c224d928d4f2500438d7daacebb25f00e2f4df3bed513d51d",
+      "skillPath": "skills/improve-ui/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "javascript-animation": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "c1fa5b33e26da174db6ab10b7a831fa13b96e5fd2aa8469bc72211633bef6b11",
+      "skillPath": "skills/javascript-animation/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
+    "lower-thirds": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "263be3117317f581ebbbae54f1bd4932a36588267270c3c73958f03f5d44f282",
+      "skillPath": "skills/lower-thirds/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
+    "mobile-native": {
+      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "computedHash": "844f98aeb3c7a0163673eef0a9287c0493d370f1429a7a21ceb2ab7b5b8c886e",
+      "skillPath": "skills/mobile-native/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "motion-art-direction": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "5ae2ee239b41f8183b14ae3cbaf0a328a7ed49909e390a93f22ffceff1e0a80e",
+      "skillPath": "skills/motion-art-direction/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
+    "photographing-software": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "85b404202451bd350583b5eeac72106c3f9ec221a9f4bd110c9335e25b828a2d",
+      "skillPath": "skills/photographing-software/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "refine-taste": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "8ca5e81c1623ced32cbd81e5b7704c895044592f54275497cd3d18da2f1806be",
+      "skillPath": "skills/refine-taste/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "remotion-video": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "5318fac83164ad31f41b1f4e30e7c132beda8818d2f4e5aa0c670d1b7b6b38b7",
+      "skillPath": "skills/remotion-video/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
+    "repo-launch-video": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "f6d6b01207bdb6efcbbd7fb85dcb5c45730feeadd4ee2835a134bacc169e93d6",
+      "skillPath": "skills/repo-launch-video/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
+    "review-animations": {
+      "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "computedHash": "a628de532893f251b83885136bff0655b3bf649952f0efb9aa2c95dd8bf26f15",
+      "skillPath": "skills/review-animations/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "session-reels": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "e8fea256729452fd98222a4404fadc2193185ec2731188e87617c40b17c61b42",
+      "skillPath": "skills/session-reels/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "talking-head-b-roll": {
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "computedHash": "6eba23c4ccaca57f373d97cbbfcfbef9ec12f5fb2c1e4511b7144855ea64f45e",
+      "skillPath": "skills/talking-head-b-roll/SKILL.md",
+      "source": "iart-ai/motion-skills",
+      "sourceType": "github"
+    },
+    "ui-skills-root": {
+      "commit": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "computedHash": "1eb4241459d13315bb10930554de1ad20bf74568bd5d0f10f4cc0edee1b72439",
+      "skillPath": "skills/ui-skills-root/SKILL.md",
+      "source": "ibelick/skills",
+      "sourceType": "github"
+    },
+    "vercel-react-best-practices": {
+      "commit": "71cac9f3874b3fcd0082a3f3db7ce63db87feafd",
+      "computedHash": "b530f31793bd38812ac7643553d4a6fd91a446a2b83ef84642314aa03b4dc811",
+      "skillPath": ".agents/skills/vercel-react-best-practices/SKILL.md",
+      "source": "vercel-labs/open-agents",
+      "sourceType": "github"
+    },
+    "web-animation-design": {
+      "commit": "71cac9f3874b3fcd0082a3f3db7ce63db87feafd",
+      "computedHash": "5ab3163ce37913cb01408ca0621df49aa920bc87140fa3b3d5092f2d9c1cd624",
+      "skillPath": ".agents/skills/web-animation-design/SKILL.md",
+      "source": "vercel-labs/open-agents",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

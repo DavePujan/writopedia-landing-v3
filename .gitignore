@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Local test folder (excluded from repo)
+zzz-Writo-test/
+
+# Environment & local logs
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.playwright-mcp/
