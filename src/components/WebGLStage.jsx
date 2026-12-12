@@ -4,6 +4,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/examples/jsm/loaders/DRACOLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { EXRLoader } from 'three/examples/jsm/loaders/EXRLoader.js';
+import { createDeviceGyroscope } from '../webgl/deviceGyroscope.js';
 import {
   BACKGROUND_FRAG,
   BACKGROUND_VERT,
@@ -348,8 +349,12 @@ export default function WebGLStage({
     let easedRotY = 0;
     let orbRotX = 0;
     let orbRotY = 0;
+    let envRotX = 0;
     let envRotY = 0;
     let waveStart = -10;
+    let isTouchActive = false;
+
+    const gyro = createDeviceGyroscope();
 
     // apekon.com periodic beat + spinOrb constants
     const BEAT_TURN_TARGET = Math.PI * 2 * 1.05; // nI
@@ -405,8 +410,18 @@ export default function WebGLStage({
       waveStart = clock.getElapsedTime();
     };
 
+    const handleTouchStart = () => {
+      isTouchActive = true;
+    };
+    const handleTouchEnd = () => {
+      isTouchActive = false;
+    };
+
     window.addEventListener('pointermove', handlePointerMove, { passive: true });
     window.addEventListener('pointerdown', handlePointerDown, { passive: true });
+    window.addEventListener('touchstart', handleTouchStart, { passive: true });
+    window.addEventListener('touchend', handleTouchEnd, { passive: true });
+    window.addEventListener('touchcancel', handleTouchEnd, { passive: true });
 
     const handleResize = () => {
       const w = window.innerWidth;
@@ -441,6 +456,15 @@ export default function WebGLStage({
       const isStatic = pausedRef.current || reduceMotionRef.current;
       if (!isStatic) {
         elapsed += dt;
+      }
+
+      const tilt = gyro.update(dt, isStatic);
+      if (tilt.hasReading) {
+        camera.position.x = tilt.x * Math.min(0.65, camera.aspect * 0.85);
+        camera.position.y = -tilt.y * 0.55;
+        if (tilt.active && !isTouchActive) {
+          pointerTarget.set(0.5 + tilt.x * 0.35, 0.5 - tilt.y * 0.35);
+        }
       }
 
       const damp = 1 - Math.exp(-6 * dt);
@@ -539,13 +563,22 @@ export default function WebGLStage({
         easedRotY += (ptrTargetRotY * rotInfluence - easedRotY) * 0.1;
         orbRotX += easedRotX;
         orbRotY += easedRotY;
+        if (tilt.active) {
+          orbRotY += tilt.deltaX * 0.9 * rotInfluence;
+          orbRotX += tilt.deltaY * 0.9 * rotInfluence;
+          envRotY += tilt.deltaX * 1.4 * rotInfluence;
+          envRotX += tilt.deltaY * 1.1 * rotInfluence;
+        } else {
+          envRotX += (0 - envRotX) * Math.min(1, dt * 4);
+        }
         envRotY -= 0.06 * dt;
       } else {
         orbSharedUniforms.u_beat.value = 0;
+        envRotX += (0 - envRotX) * Math.min(1, dt * 6);
       }
 
       orbSharedUniforms.u_rotationY.value = envRotY;
-      orbSharedUniforms.u_rotationX.value = 0;
+      orbSharedUniforms.u_rotationX.value = envRotX;
       orbSharedUniforms.u_bleed.value = footerEnter * 0.65;
 
       if (heroOrbVisible) {
@@ -593,8 +626,10 @@ export default function WebGLStage({
       if (emblemFade > 0.01) {
         emblemGroup.visible = true;
         emblemGroup.position.set(0, 1.04 - (1 - emblemFade) * 0.28, 0.8);
-        emblemGroup.rotation.y = Math.sin(elapsed * 0.55) * 0.4 + (pointerCurrent.x - 0.5) * 0.55;
-        emblemGroup.rotation.x = Math.sin(elapsed * 0.7) * 0.1 + (pointerCurrent.y - 0.5) * 0.25;
+        emblemGroup.rotation.y =
+          Math.sin(elapsed * 0.55) * 0.4 + (pointerCurrent.x - 0.5) * 0.55 + tilt.x * 0.35;
+        emblemGroup.rotation.x =
+          Math.sin(elapsed * 0.7) * 0.1 + (pointerCurrent.y - 0.5) * 0.25 + tilt.y * 0.25;
         emblemGroup.scale.setScalar((0.8 + emblemFade * 0.2) * responsiveScale);
       } else {
         emblemGroup.visible = false;
@@ -616,8 +651,12 @@ export default function WebGLStage({
     return () => {
       disposed = true;
       renderer.setAnimationLoop(null);
+      gyro.dispose();
       window.removeEventListener('pointermove', handlePointerMove);
       window.removeEventListener('pointerdown', handlePointerDown);
+      window.removeEventListener('touchstart', handleTouchStart);
+      window.removeEventListener('touchend', handleTouchEnd);
+      window.removeEventListener('touchcancel', handleTouchEnd);
       window.removeEventListener('resize', handleResize);
       dracoLoader.dispose();
       pmrem.dispose();
